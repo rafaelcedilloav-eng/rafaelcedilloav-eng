@@ -59,6 +59,16 @@ En casa corro modelos locales en una **GPU AMD de 8 GB con ROCm y 62 GB de RAM**
 
 ---
 
+## 🧬 La trilogía: Ariadna → QUASAR → CAWI
+
+<p align="center">
+  <img alt="Trilogía Ariadna → QUASAR → CAWI" src="./trilogy-ariadna-quasar-cawi.png" width="100%">
+</p>
+
+Ariadna verifica y deja trazabilidad (respuesta → claim → evidencia); QUASAR es el harness de inferencia local en Rust y el punto de entrada del bucle de aprendizaje **Ariadna → QUASAR → CAWI**; CAWI es mi diseño propio de integración asíncrona continua de pesos, hoy en **v0.1 · EXPERIMENTANDO**.
+
+---
+
 ## 🔓 Expedientes desplegables del laboratorio
 
 <details>
@@ -101,7 +111,7 @@ En casa corro modelos locales en una **GPU AMD de 8 GB con ROCm y 62 GB de RAM**
 </details>
 
 <details>
-<summary><strong>🧬 Cuaderno clasificado: CAWI (diseño propio — aún no implementado)</strong></summary>
+<summary><strong>🧬 Cuaderno clasificado: CAWI (diseño propio — v0.1 · EXPERIMENTANDO)</strong></summary>
 
 ```text
   [ tarea en curso ] ---> [ señal / error ] ---> ( cola asíncrona )
@@ -111,7 +121,7 @@ En casa corro modelos locales en una **GPU AMD de 8 GB con ROCm y 62 GB de RAM**
 ```
 
 - **CAWI · Continuous Asynchronous Weight Integration:** concepto y diseño propio documentado en `rafaelcedillo.dev` para que un modelo mejore mientras trabaja.
-- **Estado real:** todavía **no está implementado**, y prefiero decirlo de frente antes que venderlo como magia terminada.
+- **Estado real:** **v0.1 · EXPERIMENTANDO** — el primer experimento ya corrió, está preregistrado y sigue activo; cada resultado se queda en el repo.
 
 </details>
 
