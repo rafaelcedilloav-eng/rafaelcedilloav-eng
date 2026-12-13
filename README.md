@@ -59,13 +59,16 @@ En casa corro modelos locales en una **GPU AMD de 8 GB con ROCm y 62 GB de RAM**
 
 ---
 
-## 🧬 La trilogía: Ariadna → QUASAR → CAWI
+## 🧬 La arquitectura: Ariadna · Hipocampo · QUASAR · CAWI
 
 <p align="center">
-  <img alt="Trilogía Ariadna → QUASAR → CAWI" src="./trilogy-ariadna-quasar-cawi.png" width="100%">
+  <img alt="Arquitectura de 4 piezas: Ariadna · Hipocampo · QUASAR · CAWI" src="./tetrad-ariadna-hipocampo-quasar-cawi.png" width="100%">
 </p>
 
-Ariadna verifica y deja trazabilidad (respuesta → claim → evidencia); QUASAR es el harness de inferencia local en Rust y el punto de entrada del bucle de aprendizaje **Ariadna → QUASAR → CAWI**; CAWI es mi diseño propio de integración asíncrona continua de pesos, hoy en **v0.1 · EXPERIMENTANDO**.
+- **Ariadna** verifica y deja trazabilidad (respuesta → claim → evidencia).
+- **Hipocampo** (`v0.4.0`) es mi memoria personal inmutable en Rust + C++20: vaults aislados donde cada nota `.md` es la única fuente de verdad, inmutabilidad en 3 capas, manifiesto con hash encadenado, `recordar` en cascada 0→4 con un juez local que solo elige (nunca inventa texto) y 91 pruebas en verde. QUASAR puede usarlo como memoria vía MCP stdio.
+- **QUASAR** es el harness de inferencia local en Rust y el punto de entrada del bucle de aprendizaje **Ariadna → QUASAR → CAWI**.
+- **CAWI** es mi diseño propio de integración asíncrona continua de pesos, hoy en **v0.1 · EXPERIMENTANDO**.
 
 ---
 
